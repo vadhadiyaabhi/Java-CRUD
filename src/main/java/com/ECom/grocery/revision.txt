@@ -1,0 +1,13 @@
+./gradlew dependencies --configuration compileClasspath - to see the dependencies
+./gradlew clear build --refresh-dependencies
+./gradlew bootrun
+
+
+How to ignore id field of DTOs from swagger's request payloads
+How to use Sql Server with JPA
+Security configuration
+Mapper util
+Swagger configuration
+Actuator configuration
+Entity relationships
+Exception files
